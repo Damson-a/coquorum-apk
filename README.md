@@ -2,7 +2,7 @@
 
 Finanças da casa, partilhadas por quem lá vive.
 
-1. No telemóvel, descarregue a [versão 1.6.4](https://raw.githubusercontent.com/Damson-a/coquorum-apk/main/CoQuorum-1.6.4.apk).
+1. No telemóvel, descarregue a [versão 1.7.0](https://raw.githubusercontent.com/Damson-a/coquorum-apk/main/CoQuorum-1.7.0.apk).
 2. Abra o ficheiro. O Android pede autorização para instalar a partir do navegador.
 3. Entre com a sua conta Google.
 
